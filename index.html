@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiếng Anh THCS</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}body{min-height:100vh;background:linear-gradient(#063b32,#0a4a55);font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#fff;text-align:center;padding:36px 16px}
+h1{font-family:Cambria,"Times New Roman",serif;font-size:40px;color:#ffd24a}header p{margin-top:8px;color:#d8fff0;line-height:1.6}
+main{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:32px}
+a.the{display:block;width:min(340px,100%);background:#fff;color:#12352d;border-radius:18px;padding:24px 20px;text-decoration:none;border:3px solid #ffd24a}
+a.the b{display:block;font-size:22px;color:#0b6553;line-height:1.4}a.the span{display:block;margin-top:10px;font-size:15px;line-height:1.6}
+a.the i{display:inline-block;margin-top:14px;background:#d93f2b;color:#fff;font-style:normal;font-weight:700;border-radius:22px;padding:9px 24px}
+a.tai{display:inline-block;margin-top:24px;color:#ffd24a}</style><style>html.khoa body>*:not(#cuaKhoa){display:none!important}#cuaKhoa{display:none}
+html.khoa #cuaKhoa{display:flex;position:fixed;inset:0;z-index:99;align-items:center;justify-content:center;background:#0a4a55;font-family:"Segoe UI",Arial,sans-serif}
+#cuaKhoa form{background:#fff;border-radius:16px;padding:26px 24px;width:min(330px,90vw);text-align:center;color:#0b6553}
+#cuaKhoa input,#cuaKhoa button{width:100%;box-sizing:border-box;font-size:18px;padding:11px;border-radius:9px;margin-top:12px}
+#cuaKhoa input{border:1px solid #999;text-align:center}#cuaKhoa button{border:0;background:#0b6553;color:#fff;font-weight:700}
+#cuaKhoa p{color:#b00020;min-height:1.2em;margin:10px 0 0}</style>
+<script>try{if(localStorage.getItem("khoaTiengAnh")!=="07802747a243e8246da7219d1ae6935e07de1f0b185b345220b0cd58958ec627")document.documentElement.classList.add("khoa")}catch(e){document.documentElement.classList.add("khoa")}</script>
+</head>
+<body>
+<div id="cuaKhoa"><form><b style="font-size:20px">Tiếng Anh THCS</b><input type="password" inputmode="numeric" placeholder="Nhập mật khẩu" aria-label="Mật khẩu" required><button>Mở trang</button><p></p></form></div>
+<script>document.querySelector("#cuaKhoa form").addEventListener("submit",async function(e){e.preventDefault();var o=this.querySelector("input"),b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(o.value.trim())),h=Array.from(new Uint8Array(b),function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="07802747a243e8246da7219d1ae6935e07de1f0b185b345220b0cd58958ec627"){try{localStorage.setItem("khoaTiengAnh",h)}catch(e){}document.documentElement.classList.remove("khoa");dispatchEvent(new Event("resize"))}else{this.querySelector("p").textContent="Chưa đúng mật khẩu.";o.value="";o.focus()}});</script><header><h1>Tiếng Anh THCS</h1><p>Trần Thị Thanh Thủy · Trường THCS Vĩnh Thạnh Trung, tỉnh An Giang</p></header>
+<main><a class="the" href="sach-lat-50-de-anh-9.html"><b>📖 50 đề kiểm tra cuối học kì I<br>Tiếng Anh 9</b><span>Sách lật có file nghe, đáp án, tải từng đề Word và PDF<br>Năm học 2026 – 2027</span><i>Mở sách</i></a></main>
+<a class="tai" href="dap-an-50-de.docx" download>⬇ Đáp án và hướng dẫn chấm (Word)</a>
+</body></html>
