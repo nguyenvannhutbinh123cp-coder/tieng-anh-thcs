@@ -336,7 +336,7 @@ const hai=n=>String(n).padStart(2,'0');
 let soDe=0;
 function capNhatTep(d){
   soDe=d===null?0:+d.slice(1)+1;
-  document.querySelectorAll('.tep').forEach(e=>{e.style.opacity=soDe?1:.45; e.style.pointerEvents=soDe?'auto':'none';});
+  document.querySelectorAll('.tep').forEach(e=>{e.style.opacity=soDe?1:.45; e.onpointerdown=soDe?null:()=>alert('Lật tới một đề, hoặc chọn đề ở ô «Chọn đề», rồi bấm nút này nhé.');});
   if(!soDe)return;
   $('#aW').href='#'; $('#aW').dataset.tep=`de${hai(soDe)}.docx`;
   $('#aP').href='#'; $('#aP').dataset.tep=`de${hai(soDe)}.pdf`;
