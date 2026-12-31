@@ -132,11 +132,11 @@ html.khoa #cuaKhoa{display:flex;position:fixed;inset:0;z-index:99;align-items:ce
 #cuaKhoa input,#cuaKhoa button{width:100%;box-sizing:border-box;font-size:18px;padding:11px;border-radius:9px;margin-top:12px}
 #cuaKhoa input{border:1px solid #999;text-align:center}#cuaKhoa button{border:0;background:#0f766e;color:#fff;font-weight:700}
 #cuaKhoa p{color:#b00020;min-height:1.2em;margin:10px 0 0}</style>
-<script>try{if(localStorage.getItem("khoaTiengAnh")!=="07802747a243e8246da7219d1ae6935e07de1f0b185b345220b0cd58958ec627")document.documentElement.classList.add("khoa")}catch(e){document.documentElement.classList.add("khoa")}</script>
+<script>try{if(localStorage.getItem("khoaTiengAnh")!=="55fbbb9de6c380e13013f7f7621cfafdc939fe87c1b0af1cc425aa18f3744dec")document.documentElement.classList.add("khoa")}catch(e){document.documentElement.classList.add("khoa")}</script>
 </head>
 <body>
 <div id="cuaKhoa"><form><b style="font-size:20px">Tiếng Anh THCS</b><input type="password" inputmode="numeric" placeholder="Nhập mật khẩu" aria-label="Mật khẩu" required><button>Mở trang</button><p></p></form></div>
-<script>document.querySelector("#cuaKhoa form").addEventListener("submit",async function(e){e.preventDefault();var o=this.querySelector("input"),b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(o.value.trim())),h=Array.from(new Uint8Array(b),function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="07802747a243e8246da7219d1ae6935e07de1f0b185b345220b0cd58958ec627"){try{localStorage.setItem("khoaTiengAnh",h)}catch(e){}document.documentElement.classList.remove("khoa");dispatchEvent(new Event("resize"))}else{this.querySelector("p").textContent="Chưa đúng mật khẩu.";o.value="";o.focus()}});</script>
+<script>document.querySelector("#cuaKhoa form").addEventListener("submit",async function(e){e.preventDefault();var o=this.querySelector("input"),b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(o.value.trim())),h=Array.from(new Uint8Array(b),function(x){return x.toString(16).padStart(2,"0")}).join("");if(h==="55fbbb9de6c380e13013f7f7621cfafdc939fe87c1b0af1cc425aa18f3744dec"){try{localStorage.setItem("khoaTiengAnh",h)}catch(e){}document.documentElement.classList.remove("khoa");dispatchEvent(new Event("resize"))}else{this.querySelector("p").textContent="Chưa đúng mật khẩu.";o.value="";o.focus()}});</script>
 <header>
 <svg class="hoa-van" viewBox="0 0 1200 660" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
     <circle cx='1060' cy='70' r='150' fill='#fff3b0' opacity='.16'/><circle cx='1060' cy='70' r='90' fill='#fff3b0' opacity='.14'/>
